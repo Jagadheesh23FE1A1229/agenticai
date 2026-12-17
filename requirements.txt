@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 groq
 python-dotenv
+=======
+groq
+python-dotenv
+>>>>>>> b09c203d6df2670b536ca7b7ba6a59e84240e977
 streamlit
